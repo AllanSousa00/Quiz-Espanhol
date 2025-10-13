@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz de Pronomes Demonstrativos em Espanhol</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="cover" class="cover">
+        <h1><i class="fas fa-language"></i> Quiz de Pronomes Demonstrativos</h1>
+        <p class="subtitle">Domine os pronomes demonstrativos em espanhol de forma interativa e divertida!</p>
+        <button id="start-button" class="start-button">
+            <i class="fas fa-play"></i> Iniciar Quiz
+        </button>
+    </div>
+
+    <div id="tutorial" class="cover hidden">
+        <h2><i class="fas fa-graduation-cap"></i> Tutorial dos Pronomes</h2>
+        <div>
+            <table class="pronoun-table">
+                <thead>
+                    <tr>
+                        <th>Distância</th>
+                        <th>Masc. Sing.</th>
+                        <th>Fem. Sing.</th>
+                        <th>Masc. Pl.</th>
+                        <th>Fem. Pl.</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Próximo ao falante</td>
+                        <td><strong>Este</strong></td>
+                        <td><strong>Esta</strong></td>
+                        <td><strong>Estos</strong></td>
+                        <td><strong>Estas</strong></td>
+                    </tr>
+                    <tr>
+                        <td>Próximo ao ouvinte</td>
+                        <td><strong>Ese</strong></td>
+                        <td><strong>Esa</strong></td>
+                        <td><strong>Esos</strong></td>
+                        <td><strong>Esas</strong></td>
+                    </tr>
+                    <tr>
+                        <td>Distante de ambos</td>
+                        <td><strong>Aquel</strong></td>
+                        <td><strong>Aquella</strong></td>
+                        <td><strong>Aquellos</strong></td>
+                        <td><strong>Aquellas</strong></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        <button id="tutorial-next-button" class="start-button">
+            <i class="fas fa-rocket"></i> Começar Quiz
+        </button>
+    </div>
+
+    <div class="container hidden" id="quiz-content">
+        <div class="controls">
+            <button id="sound-toggle" class="control-button">
+                <i class="fas fa-volume-up"></i> Som
+            </button>
+            <button id="theme-toggle" class="control-button">
+                <i class="fas fa-moon"></i> Tema Claro
+            </button>
+            <button id="hint-button" class="control-button">
+                <i class="fas fa-lightbulb"></i> Dica
+            </button>
+        </div>
+        
+        <h1><i class="fas fa-brain"></i> Quiz de Pronomes</h1>
+
+        <div class="progress-bar">
+            <div id="progress" class="progress-fill"></div>
+        </div>
+
+        <div class="stats">
+            <div class="stat-item">
+                <span class="stat-value" id="current-score">0</span>
+                <span class="stat-label">Pontos</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-value" id="questions-remaining">10</span>
+                <span class="stat-label">Restantes</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-value" id="correct-streak">0</span>
+                <span class="stat-label">Sequência</span>
+            </div>
+        </div>
+
+        <div id="quiz-container">
+            <div id="question-container">
+                <h2 id="question-number">Pergunta 1 de 10</h2>
+                <p id="question-text"></p>
+                <div id="options-container" class="options-grid"></div>
+            </div>
+            
+            <div id="feedback-container" class="hidden">
+                <p id="feedback-text"></p>
+                <button id="next-button">
+                    <i class="fas fa-arrow-right"></i> Próxima
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <div id="score-container" class="container hidden">
+        <h2><i class="fas fa-trophy"></i> Quiz Finalizado!</h2>
+        <p id="final-score"></p>
+        <div id="best-score"></div>
+        
+        <div id="celebration" class="celebration hidden">
+            <i class="fas fa-star"></i>
+            <h3>¡Excelente Trabajo!</h3>
+        </div>
+        
+        <div id="video-container" class="video-container">
+            <h4>🎉 ¡Felicidades! 🎉</h4>
+            <p>Você se saiu muito bem! Assista a este vídeo para comemorar:</p>
+            <iframe src="/videos/1012 (1)(1).mp4" 
+                    title="Vídeo de Parabéns" 
+                    frameborder="0" 
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                    allowfullscreen>
+            </iframe>
+        </div>
+        
+        <button id="restart-button">
+            <i class="fas fa-redo"></i> Jogar Novamente
+        </button>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
